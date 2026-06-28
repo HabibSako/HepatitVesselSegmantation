@@ -21,7 +21,7 @@ Yüzlerce kesitten oluşan 3B BT hacimlerinin radyologlar tarafından manuel ola
 
 Projede, **Memorial Sloan Kettering Cancer Center (ABD)** tarafından sağlanan ve referans maskeleri kayıpsız `.nii.gz` (NIfTI) formatında saklanan veri havuzu kullanılmıştır:
 - **Toplam Havuz:** 443 Hasta
-- **Eğitim Seti:** 203 Hacim
+- **Eğitim Seti:** 253 Hacim
 - **Doğrulama (Validation) Seti:** 50 Hacim
 - **Test Seti:** 140 Hacim (Merkezi Sunucu Değerlendirmesi)
 
